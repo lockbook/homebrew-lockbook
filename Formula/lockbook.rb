@@ -2,9 +2,9 @@
 class Lockbook < Formula
   desc "The private, polished note-taking platform."
   homepage "https://github.com/lockbook/lockbook"
-  url "https://github.com/lockbook/lockbook/releases/download/26.12.14/lockbook-cli-macos.tar.gz"
-  sha256 "8d84e51c09165dcff9d3e921aee02913549b6bed59ba95e0b688e4d89298388c"
-  version "26.12.14"
+  url "https://github.com/lockbook/lockbook/releases/download/26.12.15/lockbook-cli-macos.tar.gz"
+  sha256 "48c94ea1c87338d93f49b90765c08018654e60a95d25d00f65250bb0adf95031"
+  version "26.12.15"
 
   def install
     bin.install "lockbook"
